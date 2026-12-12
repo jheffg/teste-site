@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /teste-site/obrigado.html
+
+# Sitemap publicado no GitHub Pages.
+Sitemap: https://jheffg.github.io/teste-site/sitemap.xml
