@@ -17,3 +17,12 @@ body .mobile-cta{font-size:18px;min-height:62px}
 body .menu-toggle{font-size:28px}
 @media(max-width:900px){body .navlinks{gap:16px}}
 @media(max-width:700px){body .navlinks{gap:3px}body .navlinks>a{font-size:18px;padding:14px 8px}body .nav-cta{font-size:18px;padding:16px 18px}body .button{font-size:18px;padding:17px 20px}body .text-link,body .arrow-link{font-size:17px}body .mobile-cta{font-size:19px;min-height:64px}}
+
+/* Ícone de WhatsApp fornecido: arquivo PNG preto com transparência, filtrado conforme o fundo. */
+.wa-icon{display:inline-block;width:21px;height:21px;flex:0 0 21px;object-fit:contain;vertical-align:middle;margin-right:9px;filter:brightness(0) invert(1)}
+.nav-cta .wa-icon{width:20px;height:20px;flex-basis:20px}
+.button .wa-icon{width:22px;height:22px;flex-basis:22px}
+.arrow-link .wa-icon,.practice-card>a .wa-icon,.button.light .wa-icon{filter:none}
+.footer .wa-icon{width:18px;height:18px;flex-basis:18px}
+.dark .arrow-link .wa-icon,.dark .practice-card>a .wa-icon{filter:brightness(0) invert(1)}
+@media(max-width:700px){.mobile-cta .wa-icon{width:23px;height:23px;flex-basis:23px}.nav-cta .wa-icon{width:22px;height:22px;flex-basis:22px}}
